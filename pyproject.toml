@@ -1,0 +1,17 @@
+[project]
+name = "pnjunction-line"
+version = "0.1.0"
+description = "PN-junction bias sweep (I-V) with decade-crossing annotation for the wafer line"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11"]
+
+[project.optional-dependencies]
+test = ["pytest>=7.4"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+markers = [
+    "slow: long-running acceptance tests (memory budget, breakdown)",
+]
